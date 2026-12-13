@@ -500,13 +500,13 @@ section{padding:84px 0}
 <section id="story"><div class="wrap story">
 <div class="l"><div class="over">My story</div><h2>Experience building and leading online communities.</h2>
 <div class="stbig" id="stBig">Founder</div><div class="storg" id="stOrg">HELLSPIRE DISCORD</div>
-<div class="stidx"><span id="stIdx">01</span><span class="of">/ 05</span><span class="stbar"><i id="stBar"></i></span></div></div>
+<div class="stidx"><span id="stIdx">01</span><span class="of">/ 04</span><span class="stbar"><i id="stBar"></i></span></div></div>
 <ol class="tl">
 <li class="on"><span class="tag">Founder &amp; Owner</span><h3>Hellspire Discord</h3><span class="sb">3,000+ member community</span><span class="b">Founded and own the community. Responsible for its structure, moderation, growth and day-to-day operations.</span><span class="b"><a href="https://discord.gg/hellspire">discord.gg/hellspire</a></span></li>
 <li><span class="tag">Co-owner</span><h3>HellMC</h3><span class="sb">Minecraft server</span><span class="b">Co-owner of the server.</span><span class="b">Developed the server and built its website: <a href="https://hellmc.in">hellmc.in</a></span></li>
 <li><span class="tag">Moderator</span><h3>Purge MC</h3><span class="sb">Minecraft server</span><span class="b">Moderator on the Minecraft server.</span></li>
 <li><span class="tag">Admin &amp; Manager</span><h3>MysticMS</h3><span class="sb">Minecraft server</span><span class="b">Admin and manager of the Minecraft server.</span></li>
-<li><span class="tag">Education</span><h3>B.Tech</h3><span class="sb">India</span><span class="b">Bachelor of Technology studies in India.</span></li>
+
 </ol>
 </div></section>
 
@@ -790,7 +790,7 @@ addEventListener("load",layout);
 <script>
 (function(){
 var sec=document.getElementById("story"),lis=[].slice.call(sec.querySelectorAll(".tl li")),big=document.getElementById("stBig"),org=document.getElementById("stOrg"),idx=document.getElementById("stIdx"),bar=document.getElementById("stBar"),cur=0;
-var D=[["Founder","HELLSPIRE DISCORD","rgba(242,164,126,.6)","rgba(150,170,235,.45)"],["Co-owner","HELLMC","rgba(236,150,160,.55)","rgba(244,200,150,.5)"],["Moderator","PURGE MC","rgba(200,160,200,.55)","rgba(150,190,235,.45)"],["Admin","MYSTICMS","rgba(240,200,120,.6)","rgba(220,160,150,.45)"],["B.Tech","EDUCATION","rgba(150,170,235,.5)","rgba(242,164,126,.5)"]];
+var D=[["Founder","HELLSPIRE DISCORD","rgba(242,164,126,.6)","rgba(150,170,235,.45)"],["Co-owner","HELLMC","rgba(236,150,160,.55)","rgba(244,200,150,.5)"],["Moderator","PURGE MC","rgba(200,160,200,.55)","rgba(150,190,235,.45)"],["Admin","MYSTICMS","rgba(240,200,120,.6)","rgba(220,160,150,.45)"]];
 function fit(){var mx=Math.min(144,innerWidth*.22);big.style.fontSize=mx+"px";var w=big.scrollWidth,av=big.parentNode.clientWidth;if(w>av)big.style.fontSize=Math.max(40,mx*av/w)+"px"}
 var tl=sec.querySelector(".tl");
 function line(n){var l=lis[n];if(!l||!tl)return;tl.style.setProperty("--h",Math.max(0,l.offsetTop+17-6)+"px")}
